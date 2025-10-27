@@ -6,6 +6,7 @@
 //
 
 import SwiftUI
+import Alamofire
 
 @main
 struct SPMApp: App {
@@ -15,3 +16,4 @@ struct SPMApp: App {
         }
     }
 }
+

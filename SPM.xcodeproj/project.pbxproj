@@ -6,6 +6,10 @@
 	objectVersion = 77;
 	objects = {
 
+/* Begin PBXBuildFile section */
+		2D54AC362EACDC2400BBB6B7 /* Alamofire in Frameworks */ = {isa = PBXBuildFile; productRef = 2D54AC352EACDC2400BBB6B7 /* Alamofire */; };
+/* End PBXBuildFile section */
+
 /* Begin PBXFileReference section */
 		2D54AC262EACBF5800BBB6B7 /* SPM.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = SPM.app; sourceTree = BUILT_PRODUCTS_DIR; };
 /* End PBXFileReference section */
@@ -23,6 +27,7 @@
 			isa = PBXFrameworksBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				2D54AC362EACDC2400BBB6B7 /* Alamofire in Frameworks */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -65,6 +70,7 @@
 			);
 			name = SPM;
 			packageProductDependencies = (
+				2D54AC352EACDC2400BBB6B7 /* Alamofire */,
 			);
 			productName = SPM;
 			productReference = 2D54AC262EACBF5800BBB6B7 /* SPM.app */;
@@ -94,6 +100,9 @@
 			);
 			mainGroup = 2D54AC1D2EACBF5800BBB6B7;
 			minimizedProjectReferenceProxies = 1;
+			packageReferences = (
+				2D54AC342EACDC2400BBB6B7 /* XCRemoteSwiftPackageReference "Alamofire" */,
+			);
 			preferredProjectObjectVersion = 77;
 			productRefGroup = 2D54AC272EACBF5800BBB6B7 /* Products */;
 			projectDirPath = "";
@@ -332,6 +341,25 @@
 			defaultConfigurationName = Release;
 		};
 /* End XCConfigurationList section */
+
+/* Begin XCRemoteSwiftPackageReference section */
+		2D54AC342EACDC2400BBB6B7 /* XCRemoteSwiftPackageReference "Alamofire" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/Alamofire/Alamofire";
+			requirement = {
+				kind = upToNextMajorVersion;
+				minimumVersion = 5.10.2;
+			};
+		};
+/* End XCRemoteSwiftPackageReference section */
+
+/* Begin XCSwiftPackageProductDependency section */
+		2D54AC352EACDC2400BBB6B7 /* Alamofire */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 2D54AC342EACDC2400BBB6B7 /* XCRemoteSwiftPackageReference "Alamofire" */;
+			productName = Alamofire;
+		};
+/* End XCSwiftPackageProductDependency section */
 	};
 	rootObject = 2D54AC1E2EACBF5800BBB6B7 /* Project object */;
 }
